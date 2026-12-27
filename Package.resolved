@@ -1,13 +1,13 @@
 {
-  "originHash" : "4bef46111ede7f3ba03ded0558eecadf55fb980cbd6234a0250243caab9595a7",
+  "originHash" : "ccda6f1d02ee2f34dc8f4727ff811e0effa0a97226fbbbfaeaca5f16902d8e36",
   "pins" : [
     {
       "identity" : "anylanguagemodel",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/huggingface/AnyLanguageModel",
       "state" : {
-        "revision" : "80d50b0b22291d956d43f2c67ad1339c188084a3",
-        "version" : "1.0.0"
+        "revision" : "ff052959d301c045eef17a561b71fd9b36383acb",
+        "version" : "1.5.2"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/mattt/EventSource",
       "state" : {
-        "revision" : "86b5096ac59ab46e66bd1f6377c604bc1dab0bc2",
-        "version" : "1.5.1"
+        "revision" : "c3c9534a38895f13a6fd929ea18619c97f889631",
+        "version" : "1.6.1"
       }
     },
     {
@@ -53,6 +53,15 @@
       "state" : {
         "revision" : "4fb9e7cbb4b8f5a7354005db39447f570d6b3e19",
         "version" : "1.7.3"
+      }
+    },
+    {
+      "identity" : "swift-http-types",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-http-types",
+      "state" : {
+        "revision" : "622ede3abceeb0e842ff67f711a945042e6b911f",
+        "version" : "1.9.0"
       }
     },
     {
